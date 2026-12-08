@@ -9,19 +9,18 @@ I am interested in machine learning for materials discovery.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 November 2026 - To: 06 December 2026
+From: 30 November 2026 - To: 07 December 2026
 
-Total Time: 6 hrs 39 mins
+Total Time: 5 hrs 23 mins
 
-Python       3 hrs 46 mins         ███████████░░░░░░░░░░░░░░   44.14 %
-Other        1 hr 54 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.30 %
-Markdown     1 hr 51 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.70 %
-CSV          39 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 %
-Git Config   9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.86 %
-JSON         6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.24 %
-Bash         3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 %
-Text         1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 %
-JavaScript   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 %
+Python       3 hrs 18 mins         ████████████░░░░░░░░░░░░░   47.70 %
+Other        1 hr 32 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.25 %
+Markdown     1 hr 18 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.97 %
+CSV          25 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.12 %
+Git Config   9 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.29 %
+JSON         6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.53 %
+Bash         3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.81 %
+Text         1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 %
 ```
 
 <!--END_SECTION:waka-->
