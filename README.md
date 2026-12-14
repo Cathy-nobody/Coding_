@@ -9,7 +9,7 @@ I am interested in machine learning for materials discovery.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
 Total Time: 32 mins
 
