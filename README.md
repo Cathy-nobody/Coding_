@@ -9,15 +9,15 @@ I am interested in machine learning for materials discovery.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 09 December 2026 - To: 16 December 2026
+From: 10 December 2026 - To: 17 December 2026
 
-Total Time: 3 hrs 7 mins
+Total Time: 3 hrs 59 mins
 
-Python   2 hrs 51 mins         ██████████████▓░░░░░░░░░░   58.80 %
-Other    1 hr 43 mins          █████████░░░░░░░░░░░░░░░░   35.59 %
-CSV      13 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
-HTML     1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
-JSON     1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 %
+Python   3 hrs 28 mins         █████████████▓░░░░░░░░░░░   55.16 %
+Other    2 hrs 18 mins         █████████░░░░░░░░░░░░░░░░   36.66 %
+CSV      20 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.50 %
+YAML     8 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.29 %
+JSON     1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 %
 ```
 
 <!--END_SECTION:waka-->
